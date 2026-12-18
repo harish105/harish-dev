@@ -2,11 +2,11 @@
 
 ### Hi there, I'm Harish Tiwari 👋
 
-**Lead Software Engineer** with 10+ years of experience building scalable full-stack web applications, cloud-native architectures, and high-availability systems across SaaS, fintech, e-commerce, and enterprise domains.
+**Lead Software Engineer** with 10+ years of experience building scalable full-stack web applications, cloud-native architectures, and high-availability systems across SaaS, e-commerce, gaming, and enterprise domains.
 
 - 🚀 **Experience:** 10+ years (Junior Developer → Senior Developer → Lead Software Engineer)
-- 👥 **Leadership:** Led engineering teams, mentored 5+ developers, and delivered 20+ client projects
-- ☁️ **Cloud & Architecture:** AWS, Serverless, Event-Driven Systems, CI/CD automation
+- 👥 **Leadership:** Led engineering teams, mentored 5+ developers, and delivered 10+ client projects
+- ☁️ **Cloud & Architecture:** AWS, Microservices, Serverless, Event-Driven Systems, CI/CD automation
 - 📍 **Location:** Indore, India
 - 📫 **Connect:** [LinkedIn](https://linkedin.com/in/harish-tiwari-885a66123) | [Email](mailto:harishtiwari105@gmail.com)
 
@@ -16,11 +16,15 @@
 
 ### 🛠️ Tech Stack
 
-- **Frontend:** React.js, Next.js, Angular.js, TypeScript, JavaScript (ES6+), HTML5, CSS3
-- **Backend:** Node.js, NestJS, Express.js, Meteor.js, GraphQL, REST APIs, Python
-- **Databases:** PostgreSQL, MongoDB, MySQL[cite: 1]
+- **Backend:** Node.js, TypeScript, NestJS, Express.js, Meteor.js, GraphQL, REST APIs, Python
+- **Frontend:** React.js, Next.js, AngularJS, JavaScript (ES6+), HTML5, CSS3
+- **Databases:** MongoDB, PostgreSQL, MySQL
 - **Cloud & IaC:** AWS (EC2, S3, Lambda, SNS, SQS, RDS, CloudFront, VPC, API Gateway, IAM, CloudFormation, CloudWatch, Kinesis, SSM, AppSync), AWS CDK, SST
-- **DevOps & Tools:** Docker, GitHub Actions, GitLab CI/CD, Git, Bitbucket, JIRA, Trello
+- **DevOps & Tools:** Docker, GitHub Actions, GitLab CI/CD, Git, GitHub, Bitbucket, JIRA, Trello
+- **Testing & Performance:** Jest (unit testing), k6 (load & performance testing)
+- **Architecture:** Microservices, Serverless, MVC, Event-Driven
+- **CMS / CRM / Marketing:** HubSpot
+- **AI Tools:** GitHub Copilot, ChatGPT, Claude, Amazon Q Developer, Google Gemini, Cursor AI
 
 ---
 
@@ -42,3 +46,5 @@
    `React.js` · `Next.js` · `NestJS` · `Node.js` · `GraphQL` · `AppSync` · `MongoDB` · `AWS`
 4. **Hansel (Amazon Product Recommendation Extension)** – Browser extension delivering product recommendations with REST APIs, recommendation logic, and cloud deployment.  
    `React.js` · `Node.js` · `Express.js` · `TypeScript` · `Python` · `MongoDB` · `AWS`
+5. **MyToch (Interactive Video Platform)** – AngularJS admin dashboard for an interactive video platform, with modules for analytics, video list, product list, and user list.  
+   `AngularJS` · `JavaScript` · `HTML5` · `CSS3` · `REST APIs`
